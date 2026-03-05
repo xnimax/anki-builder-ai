@@ -1,0 +1,17 @@
+{
+  "name": "anki-builder-ai",
+  "version": "1.0.1",
+  "description": "Fill questions in a text file and get answers from ChatGPT, then create Anki cards in XML format.",
+  "license": "ISC",
+  "author": "Nima Kazerouni",
+  "type": "module",
+  "main": "createAnkiCard.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node createAnkiCard.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1"
+  }
+}
